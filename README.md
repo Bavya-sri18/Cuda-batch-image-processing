@@ -110,9 +110,7 @@ For every successfully processed input image, the program generates:
 - Grayscale image
 - Gaussian blurred image
 - Sobel edge-detected image
-- 
-<img width="1247" height="427" alt="image" src="https://github.com/user-attachments/assets/a8f51f8b-8c70-4477-90e3-31c8ea8f9127" />
-
+  
 The generated images are saved in the specified output directory.
 
 ## Experimental Results
@@ -158,6 +156,20 @@ cuda-batch-image-processing/
 - Measure individual kernel execution times using CUDA events.
 - Optimize image processing using shared memory.
 - Extend the project with additional filters and image transformations.
+
+## Execution Proof
+
+### GPU Information
+<img width="902" height="401" alt="GPU" src="https://github.com/user-attachments/assets/3d4cb8a6-e07b-44e0-ae9a-b0e30bb6fbb7" />
+
+### CUDA Execution
+<img width="385" height="420" alt="Execution proof" src="https://github.com/user-attachments/assets/8c7ec7da-93fc-488d-a066-1ee119cdd7fb" />
+
+### Image Processing Results
+<img width="1247" height="427" alt="Visual comparison" src="https://github.com/user-attachments/assets/8ea0aace-6c59-4418-b04a-54fde052db7b" />
+
+### Batch Processing
+<img width="625" height="122" alt="Output count" src="https://github.com/user-attachments/assets/8705b708-6d1c-4ef7-9546-0f8a0dcd3a99" />
 
 ## Author
 
